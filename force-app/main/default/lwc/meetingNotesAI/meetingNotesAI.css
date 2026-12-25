@@ -1,0 +1,15 @@
+.border-highlight {
+    border-left: 4px solid #1589ee;
+}
+
+.section-container {
+    background-color: #f3f3f3;
+    border-radius: 4px;
+    border: 1px solid #e5e5e5;
+}
+
+.section-title {
+    color: #0070d2;
+    display: flex;
+    align-items: center;
+}
